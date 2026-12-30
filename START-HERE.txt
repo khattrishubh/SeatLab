@@ -1,0 +1,16 @@
+SEATLAB — BOOKING CONCURRENCY PROJECT
+
+1. Extract the complete ZIP first.
+2. Open index.html in a browser.
+3. Select D8 and D9 on the seat map.
+4. Choose 10 requests per seat and Safe mode.
+5. Click Watch requests compete (do not reserve the seats first).
+6. Watch Seat 1 of 2, then Seat 2 of 2. Use Pause or Next step.
+7. Open Completed seat results to see one winner and nine rejections per seat.
+8. Reset and repeat with Unsafe mode to compare.
+
+If the page does not work from a local file, use the Python HTTP server instructions in README.md.
+
+The browser demo requires no database. The Java backend is included separately
+and needs a servlet container, authentication, HTTPS, and a configured database.
+See README.md for the full setup and project explanation.
